@@ -31,6 +31,34 @@ Ráfaga de 1 segundo (de 4.5 s a 5.5 s) a 30 cuadros por segundo; se lee de izqu
 
 ![Ráfaga de la transición de papel rasgado](evidencia/rafaga-transicion-5s.jpg)
 
+## ¿Es una automatización?
+
+**Sí, la edición es automática por código, con Claude como director.** No hay línea de tiempo ni clics: Claude escribe la edición como archivos (scripts y un JSON) y las herramientas generan el video solas. Con los mismos archivos sale el mismo video cada vez, y cada cambio es una versión nueva.
+
+```
+Clips propios ──► montaje.py (ffmpeg: cortes, zoom, B/N y color) ──► base.mp4
+                  musica.py (música original por código)
+                  transiciones.py (4 rasgados + 4 destellos) ──► base-v3.mp4
+Claude escribe ──► edicion-v3.json (rótulos, zooms, cierre)
+                         │
+                         ▼
+     render.ts (Remotion) ──► volumen a -14 LUFS ──► control de calidad ──► final-v3.mp4
+```
+
+Evidencia medida en este video (de [`evidencia/reporte-calidad.md`](evidencia/reporte-calidad.md)):
+
+| Qué | Dato |
+|---|---|
+| Render final v3 | 7 min 14 s, 900 cuadros (30 s a 30 fps), sin intervención manual |
+| Volumen | −13.9 LUFS y pico −3.2 dBTP: pasa 2 de 2 checks automáticos |
+| Versiones | v1 borrador → v2 → v3, cada una un archivo nuevo |
+
+**Qué está automatizado y qué no, para ser claros:**
+
+- **Videos donde hablo a cámara:** el editor ya trae el flujo completo `/editar <video>`: transcribe, quita silencios y muletillas, pone subtítulos, títulos, tarjetas y zooms, renderiza y revisa. Se detiene en 3 puntos de control para que yo apruebe el texto, la dirección y el borrador.
+- **Videos sin voz, como este:** Claude escribió el montaje a la medida (qué clip, qué segundo, qué texto). El proceso es repetible, pero para otro video Claude tiene que escribir su propio montaje: no es "subir cualquier video y listo".
+- **Lo que siempre pongo yo:** los clips, la idea del video y el visto bueno final.
+
 ## Qué hay en este repo
 
 - `video/`: el MP4 final.
