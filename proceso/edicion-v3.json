@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "estilo_version": "0.0.0",
+  "estilo_hash": "base-neutra",
+  "lienzo": {
+    "w": 1440,
+    "h": 2560,
+    "fps": 30,
+    "base": [
+      1080,
+      1920
+    ]
+  },
+  "base": "p/2026-12-23-seminarios-sombras-color/base-v3.mp4",
+  "duracion_s": 30,
+  "titular": null,
+  "subtitulos": [],
+  "resaltar_palabras": [],
+  "tarjetas": [],
+  "stickers": [],
+  "inserts": [],
+  "zooms": [
+    {
+      "id": "z1",
+      "desde": 0,
+      "hasta": 0.5,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z2",
+      "desde": 2.5,
+      "hasta": 3,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z3",
+      "desde": 3.5,
+      "hasta": 4,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z4",
+      "desde": 4.5,
+      "hasta": 5,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z5",
+      "desde": 7.5,
+      "hasta": 8.5,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z6",
+      "desde": 9.25,
+      "hasta": 10,
+      "escala": 1.15,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z7",
+      "desde": 10.75,
+      "hasta": 11.5,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z8",
+      "desde": 14.75,
+      "hasta": 15.5333,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z9",
+      "desde": 17.25,
+      "hasta": 18.0667,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    },
+    {
+      "id": "z10",
+      "desde": 19.75,
+      "hasta": 20.6,
+      "escala": 1.12,
+      "origen": {
+        "x": 540,
+        "y": 800
+      },
+      "transicion": "corte"
+    }
+  ],
+  "efectos": [],
+  "sfx_extra": [],
+  "estilos": {},
+  "rotulos": [
+    {
+      "id": "r1",
+      "desde": 0,
+      "hasta": 1.95,
+      "grande": "NO DESLICES",
+      "chico": "si vives de trabajar la piel",
+      "caja": {
+        "x": 540,
+        "y": 800,
+        "escala": 1.2
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r2",
+      "desde": 2,
+      "hasta": 2.95,
+      "grande": "TATUADORES",
+      "chico": null,
+      "caja": {
+        "x": 540,
+        "y": 800,
+        "escala": 1.3
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r3",
+      "desde": 3,
+      "hasta": 3.95,
+      "grande": "MICROPIGMENTADORES",
+      "chico": null,
+      "caja": {
+        "x": 540,
+        "y": 800,
+        "escala": 1.3
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r4",
+      "desde": 4,
+      "hasta": 4.95,
+      "grande": "PERFORADORES",
+      "chico": null,
+      "caja": {
+        "x": 540,
+        "y": 800,
+        "escala": 1.3
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r5",
+      "desde": 5,
+      "hasta": 6.95,
+      "grande": "SE VIENE ALGO",
+      "chico": "para toda la industria",
+      "caja": {
+        "x": 540,
+        "y": 800,
+        "escala": 1.2
+      },
+      "entrada": "pop"
+    },
+    {
+      "id": "r6",
+      "desde": 7,
+      "hasta": 9.95,
+      "grande": "SOMBRAS",
+      "chico": "seminario de",
+      "caja": {
+        "x": 540,
+        "y": 1030,
+        "escala": 2
+      },
+      "entrada": "golpe",
+      "chico_arriba": true
+    },
+    {
+      "id": "r7",
+      "desde": 8,
+      "hasta": 9.95,
+      "grande": "CON CERTIFICADO",
+      "chico": null,
+      "caja": {
+        "x": 540,
+        "y": 1310,
+        "escala": 0.8
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r8",
+      "desde": 10,
+      "hasta": 12.95,
+      "grande": "COLOR",
+      "chico": "seminario de",
+      "caja": {
+        "x": 540,
+        "y": 1030,
+        "escala": 2
+      },
+      "entrada": "golpe",
+      "chico_arriba": true
+    },
+    {
+      "id": "r9",
+      "desde": 11,
+      "hasta": 12.95,
+      "grande": "CON CERTIFICADO",
+      "chico": null,
+      "caja": {
+        "x": 540,
+        "y": 1310,
+        "escala": 0.8
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r10",
+      "desde": 13,
+      "hasta": 15.45,
+      "grande": "VINNY ARTIST",
+      "chico": "los dicta",
+      "caja": {
+        "x": 540,
+        "y": 1080,
+        "escala": 1.4
+      },
+      "entrada": "golpe",
+      "chico_arriba": true
+    },
+    {
+      "id": "r11",
+      "desde": 15.5,
+      "hasta": 17.95,
+      "grande": "BIOSEGURIDAD",
+      "chico": "también con certificado",
+      "caja": {
+        "x": 540,
+        "y": 1080,
+        "escala": 1.4
+      },
+      "entrada": "golpe",
+      "marca": "check"
+    },
+    {
+      "id": "r12",
+      "desde": 18,
+      "hasta": 20.45,
+      "grande": "JONATHAN VELANDIA",
+      "chico": "Magíster en Seguridad y Salud",
+      "caja": {
+        "x": 540,
+        "y": 1080,
+        "escala": 1.3
+      },
+      "entrada": "golpe",
+      "chico_arriba": false
+    },
+    {
+      "id": "r18",
+      "desde": 18,
+      "hasta": 20.45,
+      "grande": "CERTIFICA",
+      "chico": null,
+      "caja": {
+        "x": 540,
+        "y": 940,
+        "escala": 0.5
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r13",
+      "desde": 20.5,
+      "hasta": 22.95,
+      "grande": "¿CUÁNDO? ¿DÓNDE?",
+      "chico": "pregunta antes que todos",
+      "caja": {
+        "x": 540,
+        "y": 800,
+        "escala": 1.3
+      },
+      "entrada": "golpe"
+    },
+    {
+      "id": "r14",
+      "desde": 23,
+      "hasta": 28,
+      "grande": "PIDE INFORMACIÓN",
+      "chico": "escribe ya",
+      "caja": {
+        "x": 540,
+        "y": 560,
+        "escala": 1.3
+      },
+      "entrada": "golpe",
+      "chico_arriba": true
+    },
+    {
+      "id": "r15",
+      "desde": 23.5,
+      "hasta": 28,
+      "grande": "301 520 4597",
+      "chico": "WhatsApp",
+      "caja": {
+        "x": 540,
+        "y": 880,
+        "escala": 1.4
+      },
+      "entrada": "golpe",
+      "chico_arriba": true
+    },
+    {
+      "id": "r16",
+      "desde": 24,
+      "hasta": 28,
+      "grande": "@CALMED.CO",
+      "chico": "Instagram y TikTok",
+      "caja": {
+        "x": 540,
+        "y": 1200,
+        "escala": 1.2
+      },
+      "entrada": "golpe",
+      "chico_arriba": true
+    }
+  ],
+  "cierre": {
+    "desde": 28,
+    "hasta": 30,
+    "handle": "@calmed.co",
+    "red": "instagram",
+    "oscurecer": 0.6,
+    "texto": "Vamos con toda"
+  },
+  "audio": {
+    "lufs": -14,
+    "pico_dbtp": -1.5
+  }
+}

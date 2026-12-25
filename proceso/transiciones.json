@@ -1,0 +1,10 @@
+[
+  {"en": 5.0, "tipo": "rasgado", "zoom_previo": {"escala": 1.12, "x": 540, "y": 800}},
+  {"en": 7.0, "tipo": "destello"},
+  {"en": 10.0, "tipo": "destello"},
+  {"en": 13.0, "tipo": "rasgado"},
+  {"en": 15.5333, "tipo": "destello"},
+  {"en": 18.0667, "tipo": "rasgado", "zoom_previo": {"escala": 1.12, "x": 540, "y": 800}},
+  {"en": 20.6, "tipo": "destello"},
+  {"en": 23.1, "tipo": "rasgado"}
+]
