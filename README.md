@@ -55,7 +55,7 @@ Evidencia medida en este video (de [`evidencia/reporte-calidad.md`](evidencia/re
 
 **Qué está automatizado y qué no, para ser claros:**
 
-- **Videos donde hablo a cámara:** el editor ya trae el flujo completo `/editar <video>`: transcribe, quita silencios y muletillas, pone subtítulos, títulos, tarjetas y zooms, renderiza y revisa. Se detiene en 3 puntos de control para que yo apruebe el texto, la dirección y el borrador.
+- **Videos donde hablo a cámara:** el editor trae el flujo `/editar <video>`: transcribe, quita silencios y muletillas, pone subtítulos, títulos, tarjetas y zooms, renderiza y revisa, con 3 puntos de control para que yo apruebe el texto, la dirección y el borrador. En mi equipo solo lo probé con un video de prueba de 6 s con voz sintética; todavía no con un video mío hablando a cámara.
 - **Videos sin voz, como este:** Claude escribió el montaje a la medida (qué clip, qué segundo, qué texto). El proceso es repetible, pero para otro video Claude tiene que escribir su propio montaje: no es "subir cualquier video y listo".
 - **Lo que siempre pongo yo:** los clips, la idea del video y el visto bueno final.
 
