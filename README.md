@@ -2,7 +2,13 @@
 
 Reel vertical de 30 s para anunciar los seminarios de Calmed.co, hecho con **Claude Code** como editor y **[Video Editor Architect](https://github.com/soyenriquerocha/video-editor-architect)** (Remotion) como motor de render. Lo hice siendo principiante: Claude hizo la parte técnica y me explicó cada decisión.
 
-▶️ **Video final:** [`video/seminarios-calmed-expectativa-v3.mp4`](video/seminarios-calmed-expectativa-v3.mp4) · 1080×1920 · 30 fps · 30 s
+**La edición la hizo Claude**: sin Higgsfield ni generadores de video. Cada cuadro sale de código (ffmpeg, Python y Remotion) que está en este repo.
+
+| Entrega del reto | Dónde |
+|---|---|
+| 1. Video de ejemplo (el que repliqué) | Anuncio de Facebook de un estudio de tatuajes: [referencia/](referencia/README.md) |
+| 2. Mi video, hecho con Claude | ▶️ [`video/seminarios-calmed-expectativa-v3.mp4`](video/seminarios-calmed-expectativa-v3.mp4) · 1080×1920 · 30 fps · 30 s |
+| 3. Todo lo que usé | Prompts en [prompts/](prompts/README.md), código del editor y skills en [editor/](editor/), scripts del video en [proceso/](proceso/) |
 
 ![Hoja de cuadros: un cuadro cada 2 segundos](evidencia/hoja-de-cuadros.jpg)
 
@@ -28,8 +34,17 @@ Ráfaga de 1 segundo (de 4.5 s a 5.5 s) a 30 cuadros por segundo; se lee de izqu
 ## Qué hay en este repo
 
 - `video/`: el MP4 final.
-- `proceso/`: los scripts y archivos de edición del video. Los clips originales no se incluyen.
+- `referencia/`: qué video repliqué y su análisis cuadro por cuadro.
+- `prompts/`: el prompt de operación del editor y mis pedidos.
+- `editor/`: mi copia de Video Editor Architect con lo que construimos encima: rótulos con ✅/❌ y cierre (`src/estilo/rotulos.ts`, `src/reel/Rotulo.tsx`), la herramienta ver-fino (`herramientas/estilo/ver-fino.ts`), las transiciones (`herramientas/py/transiciones.py`), los parches para Windows (anotados en `editor/ESTADO.md`) y las skills y agentes en `editor/.claude/`.
+- `proceso/`: los scripts y archivos de edición de este video. Los clips originales no se incluyen.
 - `evidencia/`: la hoja de cuadros, la ráfaga y el reporte de calidad.
+
+### Para reproducirlo
+
+1. Pega [`prompts/01-prompt-editor.md`](prompts/01-prompt-editor.md) en Claude Code y sigue la Fase 0 (instala todo).
+2. Usa la carpeta `editor/` en lugar de clonar el repo original para tener las capas nuevas.
+3. Pásale a Claude tus propios clips junto con los archivos de `proceso/` (montaje, música, transiciones y la edición v3) y pídele un video así.
 
 ## Créditos y licencias
 
